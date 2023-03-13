@@ -14,24 +14,24 @@ Stops the Marsupial EMR network server.
 
 ## Tools
 ### Settings
-Settings can be modified that affect the operation of Marsupial EMR. Settings are stored in ‘internal.db’ and will persist across EMR databases. Marsupial EMR may need to be restarted for visual settings to take effect.
-#### Network > Server IP Address
-IP address of the computer running Marsupial EMR. Uses TCP port 52101 for communication. 
-#### Clock > Use Custom Time for Clock
-Allows sims to have a repeatable start time. When checked, uses the custom time as the scenario start time when Marsupial EMR is run. When unchecked, uses the Windows system clock time (real time). 
-#### Clock > Custom Time
-The custom scenario start time. Must be entered as 24-hour time (e.g. 15:26).
-#### Tabs > Show Tab
-Allows disabling access to tabs in the EMR. Unchecking will disable access to that tab.
-#### Results > Show Ranges in Results Column
-When checked, shows lab result ranges in a column next to the lab type.
-#### Results > Show Ranges in Tooltip on Hover
-When checked, shows the lab result range in a tool-tip popup when hovering over a lab result.
-#### Flowsheet > Show WDL Definition on Tooltip Hover
-When checked, shows the WDL Definition in a tool-tip popup when hovering over a WDL assessment row.
-#### Drug Guide > Show Drug Guide Button
-When checked, enables the drug guide button to be clicked.
-#### Drug Guide > Drug Guide URL
-The URL to be opened when the drug guide button is clicked. This can be a web address (e.g. [www.drugs.com](http://www.drugs.com/)) or the path to a file (e.g. C:\drugguide.html)
-#### Reset Clock
+Settings can be modified that affect the operation of Marsupial EMR. Settings are stored in ‘internal.db’ and will persist across EMR databases. Marsupial EMR may need to be restarted for visual settings to take effect.<br /> <br /> 
+**Network > Server IP Address**<br />
+IP address of the computer running Marsupial EMR. Uses TCP port 52101 for communication. <br /> 
+**Clock > Use Custom Time for Clock**<br /> 
+Allows sims to have a repeatable start time. When checked, uses the custom time as the scenario start time when Marsupial EMR is run. When unchecked, uses the Windows system clock time (real time). <br /> 
+**Clock > Custom Time**<br /> 
+The custom scenario start time. Must be entered as 24-hour time (e.g. 15:26).<br /> 
+**Tabs > Show Tab**<br /> 
+Allows disabling access to tabs in the EMR. Unchecking will disable access to that tab.<br /> 
+**Results > Show Ranges in Results Column**<br /> 
+When checked, shows lab result ranges in a column next to the lab type.<br /> 
+**Results > Show Ranges in Tooltip on Hover**<br /> 
+When checked, shows the lab result range in a tool-tip popup when hovering over a lab result.<br /> 
+**Flowsheet > Show WDL Definition on Tooltip Hover**<br /> 
+When checked, shows the WDL Definition in a tool-tip popup when hovering over a WDL assessment row.<br /> 
+**Drug Guide > Show Drug Guide Button**<br /> 
+When checked, enables the drug guide button to be clicked.<br /> 
+**Drug Guide > Drug Guide URL**<br /> 
+The URL to be opened when the drug guide button is clicked. This can be a web address (e.g. [www.drugs.com](http://www.drugs.com/)) or the path to a file (e.g. C:\drugguide.html)<br /> 
+### Reset Clock
 If the custom time is enabled, resets the scenario clock to the custom time.
