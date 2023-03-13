@@ -1,23 +1,23 @@
 # Menu
 ## File
-### Open EMR Database
+Open EMR Database
 Opens an EMR database file (‘.db’) containing patient charts. Once opened, a shadow copy of the database will be created and saved in the same directory with the extension ‘.marsupial’. Marsupial EMR will only edit the shadow copy, leaving the original ‘.db’ file untouched. The original EMR database (‘.db’) will be remembered and reopened the next time Marsupial EMR is run, creating a new shadow copy, and overwriting the old shadow copy. 
 This allows the EMR to be easily reset between simulation groups by closing and rerunning Marsupial EMR. The original database is never altered. 
 The downside to this is if Marsupial EMR is inadvertently closed during a sim, edited data will be lost when Marsupial EMR is restarted and the shadow copy is overwritten. To avoid this, rename the ‘.marsupial’ database to ‘temp.db’ and open that file to restore the EMR. After the sim is finished, reopen the original database. 
 
 ## Network
-### Start Server
+Start Server
 Starts the Marsupial EMR network server. Marsupial EMR can be controlled remotely over a network using the Marsupial Instructor companion application. This allows the instructor to enable previously disabled orders, results, and imaging during a sim. The server is disabled on startup. The server must be manually started every time Marsupial EMR is run. The IP address of the computer running Marsupial EMR must be entered in the settings menu. TCP port 52101 is used to receive data over the network. If a firewall is present, this port must be opened for Marsupial EMR to communicate with the control computer running Marsupial Instructor. The status of the server is shown in the status bar on the bottom of the Marsupial EMR window. 
 
-### Stop Server
+Stop Server
 Stops the Marsupial EMR network server.
 
 ## Tools
-### ### Settings
+**Settings**
 Settings can be modified that affect the operation of Marsupial EMR. Settings are stored in ‘internal.db’ and will persist across EMR databases. Marsupial EMR may need to be restarted for visual settings to take effect.
-Tools > Settings > Network > Server IP Address
+Network > Server IP Address
 IP address of the computer running Marsupial EMR. Uses TCP port 52101 for communication. 
-Tools > Settings > Clock > Use Custom Time for Clock
+Clock > Use Custom Time for Clock
 Allows sims to have a repeatable start time. When checked, uses the custom time as the scenario start time when Marsupial EMR is run. When unchecked, uses the Windows system clock time (real time). 
 Tools > Settings > Clock > Custom Time
 The custom scenario start time. Must be entered as 24-hour time (e.g. 15:26).
