@@ -13,7 +13,7 @@ Starts the Marsupial EMR network server. Marsupial EMR can be controlled remotel
 Stops the Marsupial EMR network server.
 
 ## Tools
-Tools > Settings
+### ### Settings
 Settings can be modified that affect the operation of Marsupial EMR. Settings are stored in ‘internal.db’ and will persist across EMR databases. Marsupial EMR may need to be restarted for visual settings to take effect.
 Tools > Settings > Network > Server IP Address
 IP address of the computer running Marsupial EMR. Uses TCP port 52101 for communication. 
