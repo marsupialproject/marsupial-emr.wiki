@@ -15,11 +15,11 @@ Stops the Marsupial EMR network server.
 ## Tools
 **Settings**
 Settings can be modified that affect the operation of Marsupial EMR. Settings are stored in ‘internal.db’ and will persist across EMR databases. Marsupial EMR may need to be restarted for visual settings to take effect.
-Network > Server IP Address
+**Network > Server IP Address**
 IP address of the computer running Marsupial EMR. Uses TCP port 52101 for communication. 
-Clock > Use Custom Time for Clock
+**Clock > Use Custom Time for Clock**
 Allows sims to have a repeatable start time. When checked, uses the custom time as the scenario start time when Marsupial EMR is run. When unchecked, uses the Windows system clock time (real time). 
-Tools > Settings > Clock > Custom Time
+**Clock > Custom Time**
 The custom scenario start time. Must be entered as 24-hour time (e.g. 15:26).
 Tools > Settings > Tabs > Show Tab
 Allows disabling access to tabs in the EMR. Unchecking will disable access to that tab.
