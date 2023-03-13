@@ -1,6 +1,6 @@
 # Menu
 ## File
-File > Open EMR Database
+### Open EMR Database
 Opens an EMR database file (‘.db’) containing patient charts. Once opened, a shadow copy of the database will be created and saved in the same directory with the extension ‘.marsupial’. Marsupial EMR will only edit the shadow copy, leaving the original ‘.db’ file untouched. The original EMR database (‘.db’) will be remembered and reopened the next time Marsupial EMR is run, creating a new shadow copy, and overwriting the old shadow copy. 
 This allows the EMR to be easily reset between simulation groups by closing and rerunning Marsupial EMR. The original database is never altered. 
 The downside to this is if Marsupial EMR is inadvertently closed during a sim, edited data will be lost when Marsupial EMR is restarted and the shadow copy is overwritten. To avoid this, rename the ‘.marsupial’ database to ‘temp.db’ and open that file to restore the EMR. After the sim is finished, reopen the original database. 
