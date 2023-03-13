@@ -6,9 +6,10 @@ This allows the EMR to be easily reset between simulation groups by closing and 
 The downside to this is if Marsupial EMR is inadvertently closed during a sim, edited data will be lost when Marsupial EMR is restarted and the shadow copy is overwritten. To avoid this, rename the ‘.marsupial’ database to ‘temp.db’ and open that file to restore the EMR. After the sim is finished, reopen the original database. 
 
 ## Network
-Network > Start Server
+### Start Server
 Starts the Marsupial EMR network server. Marsupial EMR can be controlled remotely over a network using the Marsupial Instructor companion application. This allows the instructor to enable previously disabled orders, results, and imaging during a sim. The server is disabled on startup. The server must be manually started every time Marsupial EMR is run. The IP address of the computer running Marsupial EMR must be entered in the settings menu. TCP port 52101 is used to receive data over the network. If a firewall is present, this port must be opened for Marsupial EMR to communicate with the control computer running Marsupial Instructor. The status of the server is shown in the status bar on the bottom of the Marsupial EMR window. 
-Network > Stop Server
+
+### Stop Server
 Stops the Marsupial EMR network server.
 
 ## Tools
