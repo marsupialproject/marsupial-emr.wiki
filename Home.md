@@ -11,3 +11,8 @@ Documentation
 * Marsupial Editor
 * Marsupial Instructor
 <a/>
+
+Videos
+* [Marsupial Youtube Page](https://www.youtube.com/@marsupialemr)
+* [Marsupial Student Training Video](https://www.youtube.com/watch?v=cuZIS93NY8U)
+<a/>
