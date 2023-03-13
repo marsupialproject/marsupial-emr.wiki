@@ -8,7 +8,7 @@ Website
 
 Documentation
 * [Marsupial EMR](https://github.com/marsupialproject/marsupial-emr/wiki/Marsupial-EMR)
-* Marsupial Editor
+* [Marsupial Editor](https://github.com/marsupialproject/marsupial-emr/wiki/Marsupial-Editor)
 * Marsupial Instructor
 <a/>
 
