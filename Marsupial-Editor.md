@@ -47,7 +47,7 @@ Copies a patient and all associated data (orders, results, etc.) to a new patien
 
 ## Notes
 ### New Note
-Creates a new note entry. The MRN is automatically entered. The date is a relative date, as explained in the New Patient section. The note time must be entered as a 24-hour time with a colon (e.g. 15:26). The note type (e.g. Physician Progress Note, History and Physical, Nursing Note) and Discipline (e.g. Nursing, Cardiology) will depend on the type of note. The author can be formatted however you like (e.g. Brian Reed or Brian Reed, MD, or Reed, Brian, or Reed, Brian MD).
+Creates a new note entry. The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The note time must be entered as a 24-hour time with a colon (e.g. 15:26). The note type (e.g. Physician Progress Note, History and Physical, Nursing Note) and Discipline (e.g. Nursing, Cardiology) will depend on the type of note. The author can be formatted however you like (e.g. Brian Reed or Brian Reed, MD, or Reed, Brian, or Reed, Brian MD).
 
 Enable note determines if the note is visible in Marsupial EMR. This should be checked in most cases. If you wish to hide a note, uncheck this.
 It’s recommended to write the text of the note in a word document and paste it into the note text box.
@@ -65,7 +65,7 @@ Creates a copy of the selected note. You can choose which patient chart to copy 
 ### New Order
 Creates a new order entry. Every order will have an Order ID created automatically. Medication orders will use this to link to MAR entries for specific medication administration events.
 
-The MRN is automatically entered. The date is a relative date, as explained in the New Patient section. The note time must be entered as a 24-hour time with a colon (e.g. 15:26). For medication orders, the date and time is the time of the order, not the time the medication is due. Due times are specified under the MAR tab.
+The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The note time must be entered as a 24-hour time with a colon (e.g. 15:26). For medication orders, the date and time is the time of the order, not the time the medication is due. Due times are specified under the MAR tab.
 
 The order type can be selected from some pre-defined options (e.g. Medications, Laboratory, Respiratory) or custom order types can be manually entered. All Medications and Advanced Directive orders must use the pre-defined types because program logic depends on identifying these order types to show data elsewhere. 
 
@@ -105,7 +105,7 @@ The display order of results in Marsupial EMR is dependent on premade database e
 
 ### New Result
 Creates a new result entry. Each lab result (e.g. Hgb 14.7) is one entry, therefore a Hematology panel will require multiple result entries. 
-The MRN is automatically entered. The date is a relative date, as explained in the New Patient section. The result time must be entered as a 24-hour time with a colon (e.g. 15:26). All results with the same date and time will display in one result column in Marsupial EMR.
+The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The result time must be entered as a 24-hour time with a colon (e.g. 15:26). All results with the same date and time will display in one result column in Marsupial EMR.
 
 The lab category (e.g. Hematology) and lab type (e.g. Hemoglobin, Hematocrit) will depend on the type of result. Many predefined categories and types can be selected, but custom ones can be typed in.
 
@@ -137,7 +137,7 @@ Each image entry can show a narrative interpretation along with an actual image 
 ### New Image
 Creates a new image entry. 
 
-The MRN is automatically entered. The date is a relative date, as explained in the New Patient section. The image time must be entered as a 24-hour time with a colon (e.g. 15:26). The image type (e.g. EKG, X-Ray) can be selected from multiple predefined options, or a custom image type can be typed in. 
+The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The image time must be entered as a 24-hour time with a colon (e.g. 15:26). The image type (e.g. EKG, X-Ray) can be selected from multiple predefined options, or a custom image type can be typed in. 
 
 Filename specifies the name of the image in the Marsupial EMR/images folder that will be displayed. Enter only the filename (e.g. photo.jpg). The nophotospecified.png file will be populated by default. This is just a white square if you don’t want an image to display.
 
@@ -160,7 +160,7 @@ The display order of flowsheet data in Marsupial EMR is dependent on premade dat
 ### New Vitals/Assessment
 Creates a new flowsheet entry. Each flowsheet cell (e.g. Heart Rate 76, or Orientation disoriented to time ) is one entry, therefore a set of vital signs or a neurological assessment will require multiple flowsheet entries. Not every cell for every column needs an entry, only flowsheet cells you wish to show data in require a flowsheet entry.
 
-The MRN is automatically entered. The date is a relative date, as explained in the New Patient section. The time must be entered as a 24-hour time with a colon (e.g. 15:26). All flowsheet data with the same date and time will display in one flowsheet column in Marsupial EMR.
+The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The time must be entered as a 24-hour time with a colon (e.g. 15:26). All flowsheet data with the same date and time will display in one flowsheet column in Marsupial EMR.
 
 The flowsheet category (e.g. Vitals, Neurological) and field (e.g. Heart Rate, Orientation) will depend on the type of flowsheet data. Many predefined categories and fields can be selected, but custom ones can be typed in.
 
