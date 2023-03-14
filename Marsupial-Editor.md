@@ -65,7 +65,7 @@ Creates a copy of the selected note. You can choose which patient chart to copy 
 ### New Order
 Creates a new order entry. Every order will have an Order ID created automatically. Medication orders will use this to link to MAR entries for specific medication administration events.
 
-The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The note time must be entered as a 24-hour time with a colon (e.g. 15:26). For medication orders, the date and time is the time of the order, not the time the medication is due. Due times are specified under the MAR tab.
+The MRN is automatically entered. The date is a relative date, as explained in the [New Patient](#new-patient) section. The note time must be entered as a 24-hour time with a colon (e.g. 15:26). ***For medication orders, the date and time is the time of the order, not the time the medication is due. Due times are specified under the MAR tab.***
 
 The order type can be selected from some pre-defined options (e.g. Medications, Laboratory, Respiratory) or custom order types can be manually entered. All Medications and Advanced Directive orders must use the pre-defined types because program logic depends on identifying these order types to show data elsewhere. 
 
