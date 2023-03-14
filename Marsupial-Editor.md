@@ -23,6 +23,7 @@ Opens the selected patient’s chart for editing. You can also double click a pa
 Creates a new patient chart in the database. 
 
 MRN must be a number and a maximum of 9 digits. 
+
 Age is a numeric value with age units defining the units (e.g. Age: 85 Age Units: y/o). Marsupial defines the patient age instead of birth year to avoid modifying dates and wristbands every academic year. The birth month and day are specified, but not the year. DOB will be shown as MM/DD/XX when viewed in Marsupial EMR. 
 
 Days Admitted specifies the number of days the patient has been in the hospital or care environment. Marsupial uses a relative date system to avoid modifying dates every time a simulation or lab is run. The admit date will be calculated by subtracting the number of Days Admitted from today’s date. A value of 0 for Days Admitted specifies the patient arrived today. A value of 1 for Days Admitted specifies the patient arrived yesterday. A value of 20 for Days Admitted specifies the patient arrived 20 days ago, and so on.
