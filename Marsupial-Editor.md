@@ -12,7 +12,7 @@ Demo.db – a database with multiple example patients and a lot of example data.
 To create a new EMR database, simply make a copy of one of the above files and rename it to something new.
 
 ### Open Medication Library Database
-Opens a Medication Library database file (‘medlibrary.db’) containing barcode scannable medications. You can add, edit, and delete medications for use with barcode medication administration. Medlibrary.db is located in the Marsupial EMR directory. It’s recommended to make a backup of this file before editing.
+Opens a Medication Library database file (‘medlibrary.db’) containing barcode scannable medications. You can add, edit, and delete medications for use with barcode medication administration. Medlibrary.db is located in the Marsupial EMR directory. It’s recommended to make a backup of this file before editing. See the [Medication Library](#-medication-library) section for more information on editing the medlibrary.
 
 # Toolbar
 ## Patient
