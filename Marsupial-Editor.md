@@ -215,4 +215,26 @@ Deletes the selected MAR entry.
 ### Copy To
 Creates a copy of the selected MAR entry. You can choose which patient chart to copy the order to. The current patient will be selected by default. The MAR entry can be edited after copying. This can speed up the process of creating new MAR entries. The Order ID must be edited after copying if it will be associated with a different order.
 
+# Medication Library
+### Open Med Library
+Opens a Medication Library database file (‘medlibrary.db’) containing barcode scannable medications. You can add, edit, and delete medications for use with barcode medication administration. medlibrary.db is located in the Marsupial EMR directory. It’s recommended to make a backup of this file before editing.
+
+### New Med
+Barcode is the alphanumeric data of the barcode for the medication. Each medication package/form must have a unique barcode (i.e. furosemide 10mg tablet, 20mg tablet, and 100mg vial all have different barcodes). You can type in the barcode or just scan the medication with the cursor in the barcode box.
+
+The generic name is the generic name of the medication. The medication order and the MAR entry must match this generic name. 
+
+Dose is the numeric amount of medication in the package. Decimals are supported, but other characters are not (like ‘1,000’, or ‘5/325’ for a combination medication). Marsupial EMR supports multi-package scanning (e.g. scan two 10mg tablets for a 20mg order). 
+Units are the units associated with the dose (e.g. mg, mL). Many predefined options are available, but custom units can be typed in. It’s highly recommended to use the pre-defined options if possible.
+
+Route is either Enteral or Parenteral. This is used during medication administration and determines whether, for example, pills or vials can be accepted as valid doses for an order. 
+
+Medication form specifies the physical form the medication is in (e.g. tablet, capsule, vial). Many predefined options are available, but custom units can be typed in. It’s highly recommended to use the pre-defined options if possible.
+
+### Edit Med
+Allows editing of a previously created med entry. 
+
+### Delete Med
+Deletes the selected med entry.
+
 
