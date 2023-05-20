@@ -100,8 +100,11 @@ Deletes the selected order.
 ### Copy To
 Creates a copy of the selected order. You can choose which patient chart to copy the order to. The current patient will be selected by default. The order can be edited after copying. This can speed up the process of creating new orders. A new Order ID will be generated when the new order is saved.
 
+### Generate MAR
+Creates a MAR entry for the selected medication order. Copies most of the order information, but the time must be edited in the MAR entry.
+
 ## Results
-The display order of results in Marsupial EMR is dependent on premade database entries. These are created whenever a new patient is created. These will be listed as Date 0 Time 00:00. Do not edit or delete these. These are created for Hematology and Chemistry panels to set the display order in the EMR. Other lab types will display in the order they are entered into the database.
+The display order of results in Marsupial EMR is dependent on hidden premade database entries. These are created whenever a new patient is created for Hematology and Chemistry panels to set the display order in the EMR. Other lab types will display in the order they are entered into the database.
 
 ### New Result
 Creates a new result entry. Each lab result (e.g. Hgb 14.7) is one entry, therefore a Hematology panel will require multiple result entries. 
@@ -155,7 +158,7 @@ Deletes the selected imaging entry.
 Creates a copy of the selected imaging entry. You can choose which patient chart to copy the imaging entry to. The current patient will be selected by default. The imaging entry can be edited after copying. This can speed up the process of creating new imaging entries.
 
 ## Flowsheet
-The display order of flowsheet data in Marsupial EMR is dependent on premade database entries. These are created whenever a new patient is created. These will be listed as Date 0 Time 00:00. Do not edit or delete these. These are created for many rows to set the display order in the EMR. Custom flowsheet rows will display in the order they are entered into the database.
+The display order of flowsheet data in Marsupial EMR is dependent on hidden premade database entries. These are created whenever a new patient is created for many rows to set the display order in the EMR. Custom flowsheet rows will display in the order they are entered into the database.
 
 ### New Vitals/Assessment
 Creates a new flowsheet entry. Each flowsheet cell (e.g. Heart Rate 76, or Orientation disoriented to time ) is one entry, therefore a set of vital signs or a neurological assessment will require multiple flowsheet entries. Not every cell for every column needs an entry, only flowsheet cells you wish to show data in require a flowsheet entry.
