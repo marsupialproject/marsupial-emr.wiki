@@ -3,13 +3,11 @@
 ### Open EMR Database
 Opens an EMR database file (‘.db’) containing patient charts. Several EMR database files are distributed with Marsupial EMR. 
 
-Blank.db – a database without any patient data in it. This is a good place to start if you’re familiar with using Marsupial EMR.
+blank.db – a database without any patient data in it. This is a good place to start if you’re familiar with using Marsupial EMR.
 
-Starter.db – a database with one patient in it and some example data. This is a good place to start if you’ve never created a patient before.
+instructor-video.db – a database with multiple example patients and a lot of example data. This is a good reference to understand how to setup patient charts.
 
-Demo.db – a database with multiple example patients and a lot of example data. This is a good reference to understand how to setup patient charts.
-
-To create a new EMR database, simply make a copy of one of the above files and rename it to something new.
+To create a new EMR database, simply make a copy of one of the above files and rename it to something new. It's recommended to start with a blank database.
 
 ### Open Medication Library Database
 Opens a Medication Library database file (‘medlibrary.db’) containing barcode scannable medications. You can add, edit, and delete medications for use with barcode medication administration. Medlibrary.db is located in the Marsupial EMR directory. It’s recommended to make a backup of this file before editing. See the [Medication Library](#medication-library) section for more information on editing the medlibrary.
