@@ -1,3 +1,9 @@
+# General Info
+## Barcode Scanner
+Any barcode scanner that functions as a HID device (keyboard) and can send a 'return' or 'enter' keypress as a terminating character will work. This is the vast majority of scanners on the market. I personally use a scanner I repurposed from an old Omnicell machine, a Zebra/Symbol DS6708. It's a wired scanner that connects via USB. These are discontinued but could be bought used. A new scanner that should work would be the Zebra DS2208. These are hospital-grade scanners and something cheaper would probably be fine. 
+
+If you already have a barcode scanner and are unsure if it will work, open a text editor and scan a barcode. If it types out the text and advances to the next line, it will work.
+
 # Menu
 ## File
 ### Open EMR Database
