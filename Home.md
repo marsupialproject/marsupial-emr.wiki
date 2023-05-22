@@ -9,7 +9,7 @@ Website
 Documentation
 * [Marsupial EMR](https://github.com/marsupialproject/marsupial-emr/wiki/Marsupial-EMR)
 * [Marsupial Editor](https://github.com/marsupialproject/marsupial-emr/wiki/Marsupial-Editor)
-* Marsupial Instructor
+* [Marsupial Instructor](https://github.com/marsupialproject/marsupial-emr/wiki/Marsupial-Instructor)
 <a/>
 
 Videos
