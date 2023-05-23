@@ -6,7 +6,7 @@ If you already have a barcode scanner and are unsure if it will work, open a tex
 
 The MAR uses the MRN as the patient identifier when scanning a patient wristband. You can create your own patient wristbands using a free barcode generator online, copying that barcode into a Word document, and writing any other patient demographics next to it.
 
-![Example Wristband](/images/wristband.jpg)
+[[https://github.com/marsupialproject/marsupial-emr/blob/79c4567cadc9a00b2bd49fb889bcdb4f394699c2/images/wristband.jpg|alt=example-wristband]]
 
 # Menu
 ## File
