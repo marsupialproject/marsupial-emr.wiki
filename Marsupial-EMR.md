@@ -8,6 +8,8 @@ The MAR uses the MRN as the patient identifier when scanning a patient wristband
 
 [[https://github.com/marsupialproject/marsupial-emr/blob/79c4567cadc9a00b2bd49fb889bcdb4f394699c2/images/wristband.jpg|alt=example-wristband]]
 
+In this example, the barcode is coded for 556323
+
 # Menu
 ## File
 ### Open EMR Database
