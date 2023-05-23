@@ -4,6 +4,10 @@ Any barcode scanner that functions as a HID device (keyboard) and can send a 're
 
 If you already have a barcode scanner and are unsure if it will work, open a text editor and scan a barcode. If it types out the text and advances to the next line, it will work.
 
+The MAR uses the MRN as the patient identifier when scanning a patient wristband. You can create your own patient wristbands using a free barcode generator online, copying that barcode into a Word document, and writing any other patient demographics next to it.
+
+![Example Wristband](/images/wristband.jpg)
+
 # Menu
 ## File
 ### Open EMR Database
