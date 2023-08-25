@@ -1,4 +1,16 @@
 # General Info
+## Installation
+There's no installer, just download the release, unzip it to a folder, and run the program. The example databases are attached to the release page. You'll want to download those too. Marsupial is designed for one user to access it at a time on the local computer, so running it from a shared drive or from a network share is not recommended. The program does not support multiple instances or multiple users accessing the same database.
+
+## Networking Configuration
+If you want to use the networking features of Marsupial, you will need to configure some things.
+You will need configure Windows to give permission to applications to listen on port 52101.
+Type the following in a command prompt (you may need to run the command prompt as administrator):
+
+netsh http add urlacl url=http://+:52101/ user=Everyone listen=yes
+
+You will also need to open port 52101 to inbound UDP and TCP traffic if the Windows Firewall is enabled.
+
 ## Barcode Scanner
 Any barcode scanner that functions as a HID device (keyboard) and can send a 'return' or 'enter' keypress as a terminating character will work. This is the vast majority of scanners on the market. I personally use a scanner I repurposed from an old Omnicell machine, a Zebra/Symbol DS6708. It's a wired scanner that connects via USB. These are discontinued but could be bought used. A new scanner that should work would be the Zebra DS2208. These are hospital-grade scanners and something cheaper would probably be fine. 
 
