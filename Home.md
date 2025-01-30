@@ -14,8 +14,10 @@ Documentation
 
 Videos
 * [Marsupial Youtube Page](https://www.youtube.com/@marsupialemr)
+* [Install and Configuration Video](https://www.youtube.com/watch?v=P9KbzMhoFYA)
 * [Marsupial EMR Student Training Video](https://youtu.be/My2UvsJ_04k)
-* [Marsupial Editor - Educator Training Video](https://youtu.be/xYgTJPyzCWs)
+* [Marsupial Editor - Educator Training Video Part 1/2 - Making Charts](https://youtu.be/xYgTJPyzCWs)
+* [Marsupial Editor - Educator Training Video Part 2/2 - Medication and Monograph Libraries](https://www.youtube.com/watch?v=OYMN6fRsOkc)
 * [Marsupial Instructor - Educator Training Video](https://youtu.be/xkvNiLILEuA)
 * [Marsupial Pharmacy Student Training Video](https://youtu.be/LB9Rb7s7hY0)
 
